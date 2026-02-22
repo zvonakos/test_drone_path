@@ -1,0 +1,16 @@
+# Core ML framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Computer vision
+opencv-python>=4.7.0
+
+# Scientific computing
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# SSL certificates (required for model weight download on macOS)
+certifi
+
+# Deep feature matching (SuperPoint + LightGlue)
+lightglue @ git+https://github.com/cvg/LightGlue.git
